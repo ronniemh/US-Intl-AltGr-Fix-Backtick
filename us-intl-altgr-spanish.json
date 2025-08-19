@@ -1,0 +1,68 @@
+{
+  "title": "US Intl (PC) + AltGr Spanish + fix ` key (MX Keys)",
+  "rules": [
+    {
+      "description": "Map §/intl to ` and Shift to ~ on MX Keys",
+      "manipulators": [
+        { "type": "basic",
+          "from": { "key_code": "section" },
+          "to": [ { "key_code": "grave_accent_and_tilde" } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "section", "modifiers": { "mandatory": ["shift"] } },
+          "to": [ { "key_code": "grave_accent_and_tilde", "modifiers": ["shift"] } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "international3" },
+          "to": [ { "key_code": "grave_accent_and_tilde" } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "international3", "modifiers": { "mandatory": ["shift"] } },
+          "to": [ { "key_code": "grave_accent_and_tilde", "modifiers": ["shift"] } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "international4" },
+          "to": [ { "key_code": "grave_accent_and_tilde" } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "international4", "modifiers": { "mandatory": ["shift"] } },
+          "to": [ { "key_code": "grave_accent_and_tilde", "modifiers": ["shift"] } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "non_us_backslash" },
+          "to": [ { "key_code": "grave_accent_and_tilde" } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        },
+        { "type": "basic",
+          "from": { "key_code": "non_us_backslash", "modifiers": { "mandatory": ["shift"] } },
+          "to": [ { "key_code": "grave_accent_and_tilde", "modifiers": ["shift"] } ],
+          "conditions": [ { "type": "device_if", "identifiers": [ { "vendor_id": 1133, "product_id": 45915 } ] } ]
+        }
+      ]
+    },
+    {
+      "description": "AltGr (right_option) + vowels/n -> Spanish accents on ANY keyboard",
+      "manipulators": [
+        { "type": "basic", "from": { "key_code": "a", "modifiers": { "mandatory": ["right_option"] } }, "to": [ { "insert_text": "á" } ] },
+        { "type": "basic", "from": { "key_code": "e", "modifiers": { "mandatory": ["right_option"] } }, "to": [ { "insert_text": "é" } ] },
+        { "type": "basic", "from": { "key_code": "i", "modifiers": { "mandatory": ["right_option"] } }, "to": [ { "insert_text": "í" } ] },
+        { "type": "basic", "from": { "key_code": "o", "modifiers": { "mandatory": ["right_option"] } }, "to": [ { "insert_text": "ó" } ] },
+        { "type": "basic", "from": { "key_code": "u", "modifiers": { "mandatory": ["right_option"] } }, "to": [ { "insert_text": "ú" } ] },
+        { "type": "basic", "from": { "key_code": "n", "modifiers": { "mandatory": ["right_option"] } }, "to": [ { "insert_text": "ñ" } ] },
+
+        { "type": "basic", "from": { "key_code": "a", "modifiers": { "mandatory": ["right_option","shift"] } }, "to": [ { "insert_text": "Á" } ] },
+        { "type": "basic", "from": { "key_code": "e", "modifiers": { "mandatory": ["right_option","shift"] } }, "to": [ { "insert_text": "É" } ] },
+        { "type": "basic", "from": { "key_code": "i", "modifiers": { "mandatory": ["right_option","shift"] } }, "to": [ { "insert_text": "Í" } ] },
+        { "type": "basic", "from": { "key_code": "o", "modifiers": { "mandatory": ["right_option","shift"] } }, "to": [ { "insert_text": "Ó" } ] },
+        { "type": "basic", "from": { "key_code": "u", "modifiers": { "mandatory": ["right_option","shift"] } }, "to": [ { "insert_text": "Ú" } ] },
+        { "type": "basic", "from": { "key_code": "n", "modifiers": { "mandatory": ["right_option","shift"] } }, "to": [ { "insert_text": "Ñ" } ] }
+      ]
+    }
+  ]
+}
